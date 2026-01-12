@@ -1,18 +1,27 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primaryLight = Color(0xFF5669FF);
-  static const Color primaryDark = Color(0xFF101127);
-  static const Color blackColor = Color(0xFF1C1C1C);
-  static const Color greenColor = Color(0xFF2BA24C);
-  static const Color blueColor = Color(0xFF3B7DED);
-  static const Color orangeColor = Color(0xFFE43E2B);
-  static const Color yellowColor = Color(0xFFF0B501);
-  static const Color whiteColor = Color(0xFFFFFFFF);
-  static const Color whiteBgColor = Color(0xFFF0F0F0);
-  static const Color redColor = Color(0xFFFF5659);
-  static const Color greyColor = Color(0xFF7B7B7B);
-  // static const Color lightGreyColor = Color(0xFFF2FEFF);
+  // Light Theme Colors
+  static const Color primaryLight = Color(0xFF0E3A99);
+  static const Color backgroundLight = Color(0xFFF4F7FF);
+  static const Color onBackgroundLight = Color(0xFF1C1C1C);
+  static const Color secondaryLight = Color(0xFF686868);
+  static const Color surfaceLight = Color(0xFFFFFFFF);
+  static const Color onSurfaceLight = Color(0xFF1C1C1C);
+  static const Color errorLight = Color(0xFFFF3232);
 
-  static const Color transparentColor = Colors.transparent;
+  // Dark Theme Colors
+  static const Color primaryDark = Color(0xFF457AED);
+  static const Color backgroundDark = Color(0xFF000F30);
+  static const Color onBackgroundDark = Color(0xFFFFFFFF);
+  static const Color secondaryDark = Color(0xFFD6D6D6);
+  static const Color surfaceDark = Color(0xFF001440);
+  static const Color onSurfaceDark = Color(0xFFFFFFFF);
+  static const Color errorDark = Color(0xFFFF3232);
+
+  // Shared Colors
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color black = Color(0xFF1C1C1C);
+  static const Color grey = Color(0xFFB9B9B9);
+  static const Color transparent = Colors.transparent;
 }

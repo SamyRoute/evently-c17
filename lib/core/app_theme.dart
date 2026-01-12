@@ -1,72 +1,80 @@
-import 'package:evently_c15/core/app_colors.dart';
-import 'package:evently_c15/core/app_styles.dart';
 import 'package:flutter/material.dart';
 
+import 'app_colors.dart';
+import 'app_text_styles.dart';
+
 class AppTheme {
-  static final ThemeData lightTheme = ThemeData(
-    focusColor: AppColors.whiteBgColor,
-    cardColor: AppColors.whiteColor,
-    primaryColor: AppColors.primaryLight,
-    iconTheme: IconThemeData(color: AppColors.primaryLight),
-    scaffoldBackgroundColor: AppColors.whiteColor,
-    appBarTheme: const AppBarTheme(
-      iconTheme: IconThemeData(color: AppColors.primaryLight),
-    ),
+  static ThemeData get lightTheme => ThemeData(
+        useMaterial3: true,
+        brightness: Brightness.light,
+        colorScheme: const ColorScheme.light(
+          
+          primary: AppColors.primaryLight,
+          onPrimary: AppColors.white,
+          secondary: AppColors.secondaryLight,
+          onSecondary: AppColors.white,
+          surface: AppColors.surfaceLight,
+          onSurface: AppColors.onSurfaceLight,
+          error: AppColors.errorLight,
+          onError: AppColors.white,
+        ),
+        scaffoldBackgroundColor: AppColors.backgroundLight,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: AppColors.backgroundLight,
+          elevation: 0,
+          centerTitle: true,
+        ),
+        textTheme: TextTheme(
+          headlineLarge: AppTextStyles.headlineLarge.copyWith(color: AppColors.onSurfaceLight),
+          headlineMedium: AppTextStyles.headlineMedium.copyWith(color: AppColors.onSurfaceLight),
+          headlineSmall: AppTextStyles.headlineSmall.copyWith(color: AppColors.onSurfaceLight),
+          titleLarge: AppTextStyles.titleLarge.copyWith(color: AppColors.onSurfaceLight),
+          titleMedium: AppTextStyles.titleMedium.copyWith(color: AppColors.onSurfaceLight),
+          titleSmall: AppTextStyles.titleSmall.copyWith(color: AppColors.onSurfaceLight),
+          bodyLarge: AppTextStyles.bodyLarge.copyWith(color: AppColors.onSurfaceLight),
+          bodyMedium: AppTextStyles.bodyMedium.copyWith(color: AppColors.onSurfaceLight),
+          bodySmall: AppTextStyles.bodySmall.copyWith(color: AppColors.onSurfaceLight),
+        ),
+        floatingActionButtonTheme: const FloatingActionButtonThemeData(
+          backgroundColor: AppColors.primaryLight,
+          foregroundColor: AppColors.white,
+        ),
+      );
 
-    bottomNavigationBarTheme: BottomNavigationBarThemeData(
-      showUnselectedLabels: true,
-      elevation: 0,
-      selectedItemColor: AppColors.whiteColor,
-      selectedLabelStyle: AppStyles.bold12White,
-      unselectedLabelStyle: AppStyles.bold12White,
-      backgroundColor: AppColors.transparentColor,
-    ),
-    floatingActionButtonTheme: const FloatingActionButtonThemeData(
-      backgroundColor: AppColors.primaryLight,
-      foregroundColor: AppColors.whiteColor,
-
-      shape: StadiumBorder(
-        // side: BorderSide(color: AppColors.whiteColor, width: 4),
-      ),
-    ),
-    textTheme: TextTheme(
-      headlineLarge: AppStyles.bold20Black,
-      headlineMedium: AppStyles.bold20Black,
-      headlineSmall: AppStyles.medium16Primary,
-      bodyLarge: AppStyles.bold16Black,
-      titleLarge: AppStyles.bold20Primary,
-      titleSmall: AppStyles.regular14White,
-    ),
-  );
-
-  static final ThemeData darkTheme = ThemeData(
-    primaryColor: AppColors.primaryDark,
-    focusColor: AppColors.primaryLight,
-    cardColor: AppColors.primaryDark,
-    scaffoldBackgroundColor: AppColors.primaryDark,
-    iconTheme: IconThemeData(color: AppColors.primaryLight),
-
-    bottomNavigationBarTheme: BottomNavigationBarThemeData(
-      backgroundColor: AppColors.transparentColor,
-      elevation: 0,
-      showUnselectedLabels: true,
-      selectedItemColor: AppColors.whiteColor,
-      selectedLabelStyle: AppStyles.bold12White,
-      unselectedLabelStyle: AppStyles.bold12White,
-    ),
-    floatingActionButtonTheme: const FloatingActionButtonThemeData(
-      backgroundColor: AppColors.primaryLight,
-      foregroundColor: AppColors.whiteColor,
-      shape: StadiumBorder(
-        side: BorderSide(color: AppColors.whiteColor, width: 4),
-      ),
-    ),
-    textTheme: TextTheme(
-      headlineLarge: AppStyles.bold20White,
-      headlineMedium: AppStyles.bold20Black,
-      headlineSmall: AppStyles.medium16White,
-      bodyLarge: AppStyles.bold16White,
-      titleLarge: AppStyles.bold20Primary,
-    ),
-  );
+  static ThemeData get darkTheme => ThemeData(
+        useMaterial3: true,
+        brightness: Brightness.dark,
+        colorScheme: const ColorScheme.dark(
+          primary: AppColors.primaryDark,
+          onPrimary: AppColors.white,
+          secondary: AppColors.secondaryDark,
+          onSecondary: AppColors.white,
+          surface: AppColors.surfaceDark,
+          onSurface: AppColors.onSurfaceDark,
+          error: AppColors.errorDark,
+          onError: AppColors.white,
+        ),
+        scaffoldBackgroundColor: AppColors.backgroundDark,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: AppColors.backgroundDark,
+          elevation: 0,
+          centerTitle: true,
+        ),
+        textTheme: TextTheme(
+          headlineLarge: AppTextStyles.headlineLarge.copyWith(color: AppColors.onSurfaceDark),
+          headlineMedium: AppTextStyles.headlineMedium.copyWith(color: AppColors.onSurfaceDark),
+          headlineSmall: AppTextStyles.headlineSmall.copyWith(color: AppColors.onSurfaceDark),
+          titleLarge: AppTextStyles.titleLarge.copyWith(color: AppColors.onSurfaceDark),
+          titleMedium: AppTextStyles.titleMedium.copyWith(color: AppColors.onSurfaceDark),
+          titleSmall: AppTextStyles.titleSmall.copyWith(color: AppColors.onSurfaceDark),
+          bodyLarge: AppTextStyles.bodyLarge.copyWith(color: AppColors.onSurfaceDark),
+          bodyMedium: AppTextStyles.bodyMedium.copyWith(color: AppColors.onSurfaceDark),
+          bodySmall: AppTextStyles.bodySmall.copyWith(color: AppColors.onSurfaceDark),
+        ),
+        floatingActionButtonTheme: const FloatingActionButtonThemeData(
+          backgroundColor: AppColors.primaryDark,
+          foregroundColor: AppColors.white,
+        ),
+      );
 }
+
