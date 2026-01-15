@@ -37,7 +37,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any
-  google_fonts: ^7.0.0
+  google_fonts: ^6.3.2
 
 dev_dependencies:
   flutter_test:
