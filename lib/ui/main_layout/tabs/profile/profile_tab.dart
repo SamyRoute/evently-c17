@@ -1,12 +1,18 @@
-import 'package:evently_c17/features/main_layout/tabs/profile/widgtets/setting_widget.dart';
 import 'package:evently_c17/generated/assets.dart';
+import 'package:evently_c17/providers/lang_provider.dart';
+import 'package:evently_c17/providers/theme_provider.dart';
+import 'package:evently_c17/ui/main_layout/tabs/profile/widgtets/setting_widget.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 class ProfileTab extends StatelessWidget {
   const ProfileTab({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final themeProvider = Provider.of<ThemeProvider>(context);
+    final langProvider = Provider.of<LangProvider>(context);
+
     return SafeArea(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20),
@@ -27,11 +33,23 @@ class ProfileTab extends StatelessWidget {
             ),
             SettingWidget(
               title: "Dark Mode",
-              actionIcon: Switch(value: true, onChanged: (value) {}),
+              actionIcon: Switch(
+                value: themeProvider.currentTheme == ThemeMode.dark,
+                onChanged: (value) {
+                  themeProvider.toggleTheme(
+                    value ? ThemeMode.dark : ThemeMode.light,
+                  );
+                },
+              ),
             ),
             SettingWidget(
               title: "English",
-              actionIcon: Switch(value: true, onChanged: (value) {}),
+              actionIcon: Switch(
+                value: langProvider.currentLang == 'ar',
+                onChanged: (value) {
+                  langProvider.changeLang(value ? 'ar' : 'en');
+                },
+              ),
             ),
             SettingWidget(
               title: "Logout",

@@ -1,10 +1,13 @@
 import 'package:evently_c17/core/app_colors.dart';
-import 'package:evently_c17/features/main_layout/tabs/favourite/favourite_tab.dart';
-import 'package:evently_c17/features/main_layout/tabs/home/home_tab.dart';
-import 'package:evently_c17/features/main_layout/tabs/profile/profile_tab.dart';
 import 'package:evently_c17/generated/assets.dart';
 import 'package:evently_c17/l10n/app_localizations.dart';
+import 'package:evently_c17/ui/main_layout/tabs/favourite/favourite_tab.dart';
+import 'package:evently_c17/ui/main_layout/tabs/home/home_tab.dart';
+import 'package:evently_c17/ui/main_layout/tabs/profile/profile_tab.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import '../../providers/theme_provider.dart';
 
 class MainLayoutScreen extends StatefulWidget {
   MainLayoutScreen({super.key});
@@ -18,6 +21,8 @@ class _MainLayoutScreenState extends State<MainLayoutScreen> {
   List<Widget> tabs = [HomeTab(), FavouriteTab(), ProfileTab()];
   @override
   Widget build(BuildContext context) {
+    final themeProvider = context.read<ThemeProvider>();
+
     return Scaffold(
       floatingActionButton: FloatingActionButton(
         onPressed: () {},
