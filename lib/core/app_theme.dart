@@ -7,7 +7,9 @@ class AppTheme {
   static ThemeData get lightTheme => ThemeData(
     useMaterial3: true,
     brightness: Brightness.light,
+
     colorScheme: const ColorScheme.light(
+      outline: AppColors.strokeLight,
       primary: AppColors.primaryLight,
       onPrimary: AppColors.white,
       secondary: AppColors.secondaryLight,
@@ -17,11 +19,24 @@ class AppTheme {
       error: AppColors.errorLight,
       onError: AppColors.white,
     ),
+    
     scaffoldBackgroundColor: AppColors.backgroundLight,
     appBarTheme: const AppBarTheme(
       backgroundColor: AppColors.backgroundLight,
       elevation: 0,
       centerTitle: true,
+    ),
+    cardColor: AppColors.backgroundLight,
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      
+      style: ButtonStyle(
+
+        backgroundColor: WidgetStatePropertyAll(AppColors.primaryLight),
+        foregroundColor: WidgetStatePropertyAll(AppColors.white),
+        shape: WidgetStatePropertyAll(
+          RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+        ),
+      ),
     ),
     textTheme: TextTheme(
       headlineLarge: AppTextStyles.headlineLarge.copyWith(
@@ -57,9 +72,18 @@ class AppTheme {
       foregroundColor: AppColors.white,
       shape: CircleBorder(),
     ),
-    tabBarTheme: const TabBarThemeData(
+    tabBarTheme: TabBarThemeData(
       labelColor: AppColors.white,
       unselectedLabelColor: AppColors.primaryLight,
+      unselectedLabelStyle: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.normal,
+      ),
+      labelStyle: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+      indicator: BoxDecoration(
+        color: AppColors.primaryLight,
+        borderRadius: BorderRadius.circular(15),
+      ),
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: AppColors.white,
@@ -74,6 +98,7 @@ class AppTheme {
             fontSize: 14,
           );
         }
+        return null;
       }),
       iconTheme: WidgetStateProperty.resolveWith((states) {
         if (states.contains(WidgetState.selected)) {
@@ -88,6 +113,7 @@ class AppTheme {
     useMaterial3: true,
     brightness: Brightness.dark,
     colorScheme: const ColorScheme.dark(
+      outline: AppColors.strokeDark,
       primary: AppColors.primaryDark,
       onPrimary: AppColors.white,
       secondary: AppColors.secondaryDark,
@@ -97,6 +123,7 @@ class AppTheme {
       error: AppColors.errorDark,
       onError: AppColors.white,
     ),
+    cardColor: AppColors.backgroundDark,
     scaffoldBackgroundColor: AppColors.backgroundDark,
     appBarTheme: const AppBarTheme(
       backgroundColor: AppColors.backgroundDark,
@@ -136,9 +163,24 @@ class AppTheme {
       backgroundColor: AppColors.primaryDark,
       foregroundColor: AppColors.white,
     ),
-    tabBarTheme: const TabBarThemeData(
+
+    tabBarTheme: TabBarThemeData(
       labelColor: AppColors.white,
-      unselectedLabelColor: AppColors.white,
+      unselectedLabelColor: AppColors.primaryDark,
+      unselectedLabelStyle: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.normal,
+        color: AppColors.onBackgroundDark,
+      ),
+      labelStyle: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.bold,
+        // color: AppColors.onBackgroundDark,
+      ),
+      indicator: BoxDecoration(
+        color: AppColors.primaryDark,
+        borderRadius: BorderRadius.circular(15),
+      ),
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: AppColors.backgroundDark,
@@ -161,3 +203,4 @@ class AppTheme {
     ),
   );
 }
+ 

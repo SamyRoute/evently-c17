@@ -9,6 +9,7 @@ class AppColors {
   static const Color surfaceLight = Color(0xFFFFFFFF);
   static const Color onSurfaceLight = Color(0xFF1C1C1C);
   static const Color errorLight = Color(0xFFFF3232);
+  static const Color strokeLight = Color(0xFFF0F0F0);
 
   // Dark Theme Colors
   static const Color primaryDark = Color(0xFF457AED);
@@ -18,6 +19,7 @@ class AppColors {
   static const Color surfaceDark = Color(0xFF001440);
   static const Color onSurfaceDark = Color(0xFFFFFFFF);
   static const Color errorDark = Color(0xFFFF3232);
+  static const Color strokeDark = Color(0xFF002D8F);
 
   // Shared Colors
   static const Color white = Color(0xFFFFFFFF);
