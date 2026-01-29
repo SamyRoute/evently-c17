@@ -7,7 +7,42 @@ class AppTheme {
   static ThemeData get lightTheme => ThemeData(
     useMaterial3: true,
     brightness: Brightness.light,
-
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: Size(double.infinity, 55),
+        shape: RoundedSuperellipseBorder(
+            side: BorderSide(color: AppColors.strokeLight),
+          borderRadius: BorderRadius.circular(16),
+        ),
+        backgroundColor: AppColors.primaryLight,
+        foregroundColor: AppColors.white,
+      ),
+    ),
+    inputDecorationTheme: InputDecorationThemeData(
+      prefixIconColor: AppColors.secondaryLight,
+      suffixIconColor: AppColors.secondaryLight,
+      fillColor: AppColors.white,
+      filled: true,
+      labelStyle: AppTextStyles.labelSmall.copyWith(
+        color: AppColors.secondaryLight,
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.errorLight),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.primaryLight),
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.errorLight),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.strokeLight),
+      ),
+    ),
     colorScheme: const ColorScheme.light(
       outline: AppColors.strokeLight,
       primary: AppColors.primaryLight,
@@ -19,7 +54,7 @@ class AppTheme {
       error: AppColors.errorLight,
       onError: AppColors.white,
     ),
-    
+
     scaffoldBackgroundColor: AppColors.backgroundLight,
     appBarTheme: const AppBarTheme(
       backgroundColor: AppColors.backgroundLight,
@@ -27,20 +62,15 @@ class AppTheme {
       centerTitle: true,
     ),
     cardColor: AppColors.backgroundLight,
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      
-      style: ButtonStyle(
-
-        backgroundColor: WidgetStatePropertyAll(AppColors.primaryLight),
-        foregroundColor: WidgetStatePropertyAll(AppColors.white),
-        shape: WidgetStatePropertyAll(
-          RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-        ),
-      ),
-    ),
     textTheme: TextTheme(
       headlineLarge: AppTextStyles.headlineLarge.copyWith(
         color: AppColors.onSurfaceLight,
+      ),
+      labelMedium: AppTextStyles.labelMedium.copyWith(
+        color: AppColors.primaryLight,
+      ),
+      labelSmall: AppTextStyles.labelSmall.copyWith(
+        color: AppColors.secondaryLight,
       ),
       headlineMedium: AppTextStyles.headlineMedium.copyWith(
         color: AppColors.onSurfaceLight,
@@ -112,6 +142,42 @@ class AppTheme {
   static ThemeData get darkTheme => ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
+    inputDecorationTheme: InputDecorationThemeData(
+      prefixIconColor: AppColors.grey,
+      suffixIconColor: AppColors.grey,
+      fillColor: AppColors.surfaceDark,
+      filled: true,
+      labelStyle: AppTextStyles.labelSmall.copyWith(
+        color: AppColors.secondaryDark,
+      ),
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.errorDark),
+      ),
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.primaryDark),
+      ),
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.errorDark),
+      ),
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(16),
+        borderSide: BorderSide(color: AppColors.strokeDark),
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        minimumSize: Size(double.infinity, 55),
+        shape: RoundedSuperellipseBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: AppColors.strokeDark),
+        ),
+        backgroundColor: AppColors.primaryDark,
+        foregroundColor: AppColors.white,
+      ),
+    ),
     colorScheme: const ColorScheme.dark(
       outline: AppColors.strokeDark,
       primary: AppColors.primaryDark,
@@ -134,6 +200,7 @@ class AppTheme {
       headlineLarge: AppTextStyles.headlineLarge.copyWith(
         color: AppColors.onSurfaceDark,
       ),
+      labelMedium: AppTextStyles.labelMedium.copyWith(color: AppColors.white),
       headlineMedium: AppTextStyles.headlineMedium.copyWith(
         color: AppColors.onSurfaceDark,
       ),
@@ -203,4 +270,3 @@ class AppTheme {
     ),
   );
 }
- 

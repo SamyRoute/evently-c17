@@ -2,6 +2,8 @@ import 'package:evently_c17/core/app_routes.dart';
 import 'package:evently_c17/l10n/app_localizations.dart';
 import 'package:evently_c17/providers/lang_provider.dart';
 import 'package:evently_c17/providers/theme_provider.dart';
+import 'package:evently_c17/ui/auth/screens/login_screen.dart';
+import 'package:evently_c17/ui/auth/screens/register_screen.dart';
 import 'package:evently_c17/ui/main_layout/main_layout_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -37,9 +39,15 @@ class MyApp extends StatelessWidget {
       title: 'Evently',
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
-      themeMode: themeProvider.currentTheme,
-      initialRoute: AppRoutes.home,
-      routes: {AppRoutes.home: (context) => MainLayoutScreen()},
+      // themeMode: themeProvider.currentTheme,
+      themeMode: ThemeMode.light,
+
+      initialRoute: AppRoutes.register,
+      routes: {
+        AppRoutes.home: (context) => MainLayoutScreen(),
+        AppRoutes.login: (context) => LoginScreen(),
+        AppRoutes.register: (context) => RegisterScreen(),
+      },
     );
   }
 }

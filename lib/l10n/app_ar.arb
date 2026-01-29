@@ -57,5 +57,13 @@
   "please_enter_rePassword": "يرجى إدخال إعادة كلمة المرور",
   "please_enter_valid_email": "يرجى إدخال بريد إلكتروني صالح",
   "password_validation": "يجب أن تكون كلمة المرور مكونة من 6 أحرف على الأقل.",
-  "re_password_validation": "إعادة كلمة المرور لا تطابق كلمة المرور"
+  "re_password_validation": "إعادة كلمة المرور لا تطابق كلمة المرور",
+  "login_to_your_account": "تسجيل الدخول إلى حسابك",
+  "enter_email": "أدخل بريدك الإلكتروني",
+  "enter_password": "أدخل كلمة المرور الخاصة بك",
+  "forget_password_question": "هل نسيت كلمة المرور؟",
+  "signup": "تسجيل",
+  "sign_up": "تسجيل جديد",
+  "enter_name": "أدخل اسمك",
+  "confirm_password": "تأكيد كلمة المرور"
 }

@@ -2,10 +2,17 @@
 class Assets {
   Assets._();
 
+  static const String assetsImagesEventlyTitle =
+      'assets/images/evently_title.svg';
   static const String imagesBirthdayDark = 'assets/images/birthday_dark.png';
   static const String imagesBirthdayLight = 'assets/images/birthday_light.png';
   static const String imagesBookClubDark = 'assets/images/book_club_dark.png';
   static const String imagesBookClubLight = 'assets/images/book_club_light.png';
+  static const String imagesEventlyTitle = 'assets/images/evently_title.svg';
+  static const String imagesEventlyTitleDark =
+      'assets/images/evently_title_dark.png';
+  static const String imagesEventlyTitleLight =
+      'assets/images/evently_title_light.png';
   static const String imagesExhibitionDark =
       'assets/images/exhibition_dark.png';
   static const String imagesExhibitionLight =
@@ -25,4 +32,6 @@ class Assets {
   static const String imagesSportDark = 'assets/images/sport_dark.png';
   static const String imagesSportLight = 'assets/images/sport_light.png';
   static const String imagesSun = 'assets/images/sun.png';
+  static const String imagesSvgviewerOutput =
+      'assets/images/svgviewer-output.svg';
 }

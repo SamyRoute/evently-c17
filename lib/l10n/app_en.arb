@@ -23,7 +23,7 @@
   "password" : "Password",
   "name" : "Name",
   "re_password" : "Re Password",
-  "already_have_account" : "Already Have Account",
+  "already_have_account" : "Already have an account? ",
   "sport" : "Sport",
   "birthday" : "Birthday",
   "meeting" : "Meeting",
@@ -57,6 +57,13 @@
   "please_enter_rePassword":"Please enter Re-Password",
   "please_enter_valid_email":"Please enter valid Email",
   "password_validation":"Password should me at least 6 chars.",
-  "re_password_validation":"Re-Password doesn't match Password"
-
+  "re_password_validation":"Re-Password doesn't match Password",
+  "login_to_your_account":"Login to your account",
+  "enter_email": "Enter your email",
+  "enter_password": "Enter your password",
+  "forget_password_question": "Forget Password?",
+  "signup": "Signup",
+  "sign_up": "Sign up",
+  "enter_name": "Enter your name",
+  "confirm_password": "Confirm your password"
 }

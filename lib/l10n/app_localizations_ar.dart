@@ -186,4 +186,28 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get re_password_validation => 'إعادة كلمة المرور لا تطابق كلمة المرور';
+
+  @override
+  String get login_to_your_account => 'تسجيل الدخول إلى حسابك';
+
+  @override
+  String get enter_email => 'أدخل بريدك الإلكتروني';
+
+  @override
+  String get enter_password => 'أدخل كلمة المرور الخاصة بك';
+
+  @override
+  String get forget_password_question => 'هل نسيت كلمة المرور؟';
+
+  @override
+  String get signup => 'تسجيل';
+
+  @override
+  String get sign_up => 'تسجيل جديد';
+
+  @override
+  String get enter_name => 'أدخل اسمك';
+
+  @override
+  String get confirm_password => 'تأكيد كلمة المرور';
 }

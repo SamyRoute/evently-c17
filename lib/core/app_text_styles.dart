@@ -4,7 +4,8 @@ import 'package:google_fonts/google_fonts.dart';
 class AppTextStyles {
   static TextStyle get headlineLarge =>
       GoogleFonts.poppins(fontSize: 24, fontWeight: FontWeight.bold);
-
+  static TextStyle get labelMedium =>
+      GoogleFonts.poppins(fontSize: 24, fontWeight: FontWeight.w600);
   static TextStyle get headlineMedium =>
       GoogleFonts.poppins(fontSize: 20, fontWeight: FontWeight.bold);
 
@@ -28,4 +29,6 @@ class AppTextStyles {
 
   static TextStyle get bodySmall =>
       GoogleFonts.poppins(fontSize: 12, fontWeight: FontWeight.normal);
+  static TextStyle get labelSmall =>
+      GoogleFonts.poppins(fontSize: 14, fontWeight: FontWeight.normal);
 }

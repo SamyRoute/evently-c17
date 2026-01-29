@@ -81,7 +81,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get re_password => 'Re Password';
 
   @override
-  String get already_have_account => 'Already Have Account';
+  String get already_have_account => 'Already have an account? ';
 
   @override
   String get sport => 'Sport';
@@ -184,4 +184,28 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get re_password_validation => 'Re-Password doesn\'t match Password';
+
+  @override
+  String get login_to_your_account => 'Login to your account';
+
+  @override
+  String get enter_email => 'Enter your email';
+
+  @override
+  String get enter_password => 'Enter your password';
+
+  @override
+  String get forget_password_question => 'Forget Password?';
+
+  @override
+  String get signup => 'Signup';
+
+  @override
+  String get sign_up => 'Sign up';
+
+  @override
+  String get enter_name => 'Enter your name';
+
+  @override
+  String get confirm_password => 'Confirm your password';
 }
