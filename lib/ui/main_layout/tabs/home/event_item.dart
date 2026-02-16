@@ -1,8 +1,11 @@
 import 'package:evently_c17/core/utils/string_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:provider/provider.dart';
 
 import '../../../../models/event.dart';
+import '../../../../providers/events_provider.dart';
+import '../../../../providers/user_provider.dart';
 
 class EventItem extends StatelessWidget {
   final Event event;
@@ -91,7 +94,13 @@ class TitleContainer extends StatelessWidget {
           Text(event.title, style: Theme.of(context).textTheme.titleSmall),
           Spacer(),
           InkWell(
-            onTap: () {},
+            onTap: () {
+              event.isFavourite = !event.isFavourite;
+              context.read<EventsProvider>().updateEventFavourite(
+                event,
+                context.read<UserProvider>().currentUser?.id ?? '',
+              );
+            },
             child: Icon(
               event.isFavourite ? Icons.favorite : Icons.favorite_border,
               color: Theme.of(context).colorScheme.primary,

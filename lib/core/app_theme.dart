@@ -7,11 +7,31 @@ class AppTheme {
   static ThemeData get lightTheme => ThemeData(
     useMaterial3: true,
     brightness: Brightness.light,
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.primaryLight,
+        textStyle: AppTextStyles.titleMedium.copyWith(
+          decoration: TextDecoration.underline,
+        ),
+      ),
+    ),
+    iconButtonTheme: IconButtonThemeData(
+      style: IconButton.styleFrom(
+        padding: EdgeInsets.zero,
+        foregroundColor: AppColors.primaryLight,
+        backgroundColor: AppColors.white,
+        alignment: Alignment.center,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(10),
+          side: BorderSide(width: 2, color: AppColors.strokeLight),
+        ),
+      ),
+    ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
         minimumSize: Size(double.infinity, 55),
         shape: RoundedSuperellipseBorder(
-            side: BorderSide(color: AppColors.strokeLight),
+          side: BorderSide(color: AppColors.strokeLight),
           borderRadius: BorderRadius.circular(16),
         ),
         backgroundColor: AppColors.primaryLight,
@@ -62,6 +82,13 @@ class AppTheme {
       centerTitle: true,
     ),
     cardColor: AppColors.backgroundLight,
+    cardTheme: CardThemeData(
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedSuperellipseBorder(
+        borderRadius: BorderRadius.circular(15),
+        side: BorderSide(width: .6, color: AppColors.strokeLight),
+      ),
+    ),
     textTheme: TextTheme(
       headlineLarge: AppTextStyles.headlineLarge.copyWith(
         color: AppColors.onSurfaceLight,
@@ -142,6 +169,13 @@ class AppTheme {
   static ThemeData get darkTheme => ThemeData(
     useMaterial3: true,
     brightness: Brightness.dark,
+    cardTheme: CardThemeData(
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedSuperellipseBorder(
+        borderRadius: BorderRadius.circular(15),
+        side: BorderSide(width: .6, color: AppColors.strokeDark),
+      ),
+    ),
     inputDecorationTheme: InputDecorationThemeData(
       prefixIconColor: AppColors.grey,
       suffixIconColor: AppColors.grey,
@@ -167,6 +201,19 @@ class AppTheme {
         borderSide: BorderSide(color: AppColors.strokeDark),
       ),
     ),
+
+    iconButtonTheme: IconButtonThemeData(
+      style: IconButton.styleFrom(
+        padding: EdgeInsets.zero,
+        foregroundColor: AppColors.primaryDark,
+        backgroundColor: AppColors.surfaceDark,
+        alignment: Alignment.center,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(10),
+          side: BorderSide(width: 2, color: AppColors.strokeDark),
+        ),
+      ),
+    ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
         minimumSize: Size(double.infinity, 55),
@@ -188,6 +235,14 @@ class AppTheme {
       onSurface: AppColors.onSurfaceDark,
       error: AppColors.errorDark,
       onError: AppColors.white,
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: AppColors.primaryDark,
+        textStyle: AppTextStyles.titleMedium.copyWith(
+          decoration: TextDecoration.underline,
+        ),
+      ),
     ),
     cardColor: AppColors.backgroundDark,
     scaffoldBackgroundColor: AppColors.backgroundDark,
